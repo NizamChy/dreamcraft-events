@@ -4,7 +4,7 @@
 
 The website of an event planner: weddings, birthdays, engagements, anniversaries, retirement parties and baby showers. The logo's six petals are the menu, one for each occasion.
 
-**[Live site](https://dreamcraft-events.web.app)**
+**[Live site](https://dreamcraft-moments.web.app)**
 
 ## Features
 
@@ -60,5 +60,3 @@ VITE_AUTH_EMULATOR=http://127.0.0.1:9099
 npm run build
 firebase deploy --only hosting
 ```
-
-This also publishes `old-site`, which sends visitors of the old address to the new one.
