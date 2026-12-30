@@ -1,5 +1,32 @@
-@import url("https://fonts.googleapis.com/css2?family=Great+Vibes&family=IBM+Plex+Serif:wght@400;500;600;700&display=swap");
-
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-white font-sans text-plum antialiased;
+  }
+}
+
+/* The wheel opens once, like a flower, when the page loads. */
+@keyframes unfold {
+  from {
+    opacity: 0;
+    transform: rotate(-50deg) scale(0.35);
+  }
+}
+.petal {
+  animation: unfold 900ms cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .petal {
+    animation: none;
+  }
+}
